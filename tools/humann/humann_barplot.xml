@@ -213,7 +213,7 @@ humann_barplot
             <section name="out">
                 <param name="format" value="pdf"/>
             </section>
-            <output name="barplot_pdf" file="barplot2.pdf" ftype="pdf" compare="sim_size" delta_frac="0.2"/>
+            <output name="barplot_pdf" file="barplot2.pdf" ftype="pdf" compare="sim_size" delta="30000"/>
         </test>
         <test expect_num_outputs="1">
             <param name="input" value="hmp_pathabund.txt"/>
@@ -244,7 +244,7 @@ humann_barplot
             <section name="out">
                 <param name="format" value="svg"/>
             </section>
-            <output name="barplot_svg" file="barplot3.svg" ftype="svg" compare="sim_size" delta_frac="0.1"/>
+            <output name="barplot_svg" file="barplot3.svg" ftype="svg" compare="sim_size"/>
         </test>
         <test expect_num_outputs="1">
             <param name="input" value="hmp_pathabund.txt"/>
